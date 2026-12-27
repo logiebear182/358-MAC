@@ -56,11 +56,51 @@ At a conservative **`45,000 psi` design MAP**, upper-bound bolt thrust (`~6,842 
 
 ---
 
+## .358 MAC vs .358 MGP
+
+The **.358 MGP** is a 2008 AR-15 wildcat by MGP Customs. It is made from **6.8 SPC** brass necked up to `.358"` and trimmed to `1.630"`, with a `.4207"` base (6.8 SPC parent). It uses a standard 6.8 SPC bolt and modified PRI magazines. The **.358 MAC** starts from **.400 Legend** brass necked down to `.358"`, with a `1.550"` case and a `.4400"` base, on the same `.422"` 6.8 SPC bolt face. Both are held to a `2.260"` overall length. At that length, the MAC leaves `.710"` of the bullet outside the case, compared with `.630"` for the MGP, so the MAC's shorter case leaves more room for longer bullets.
+
+No dimensioned .358 MGP cartridge or chamber drawing was found. The shoulder position, shoulder angle, neck length, neck diameter, and case capacity of the standard MGP are not published, and builders have described its neck as short. On the drawing below, the unpublished front of the MGP case is left open and marked as unknown rather than drawn to a guessed shape.
+
+![.358 MAC vs .358 MGP same-scale comparison](358-mac-vs-358-mgp.png)
+
+| | .358 MGP (standard) | .358 MAC |
+|---|---|---|
+| Parent case | 6.8 SPC, necked up to `.358"` | .400 Legend, necked down to `.358"` |
+| Case length | `1.630"` | `1.550"` |
+| Base diameter | `.4207"` (6.8 SPC parent) | `.4400"` |
+| Bolt | Standard 6.8 SPC bolt | `.422"` 6.8 SPC bolt face |
+| Magazine | Modified PRI 6.8 magazines | 6.8 / .400 Legend AR magazines (feeding not yet tested) |
+| Bullet outside the case at `2.260"` | `.630"` | `.710"` |
+| Shoulder, neck, capacity | Not published | `30°` shoulder, `.285"` neck, `~40.7 gr H2O` (estimated) |
+
+**Velocity.** The figures below are not a controlled comparison: the MGP numbers are measured, and the MAC numbers are simulations.
+
+| Bullet | .358 MGP, measured by the designer, `16.5"` barrel | .358 MAC, GRT simulation, `45,000 psi`, `16"` barrel |
+|---|---|---|
+| `200 gr` Hornady FTX | 2,018–2,132 fps (measured) | 2,239 fps (simulated) |
+| `180 gr` Barnes TTSX | 2,181 fps (measured) | 2,317 fps (simulated) |
+
+An independent builder later [pressure-tested the .358 MGP](https://carolinafirearmsforum.com/index.php?threads/358-mgp.45072/) with a strain gauge. His best result with the `200 gr` Remington was about 2,100 fps at 52,000 psi, and the `180 gr` Speer reached 2,340 fps at about 54,800–55,700 psi. Results like these depend on the brass, barrel, and components used, and they show why any new .358 AR cartridge, the .358 MAC included, should be pressure-tested rather than judged on velocity alone.
+
+**Later MGP variants.** MGP Customs later worked on versions built on other cases. A `.22 Nosler`-based version ([.358 MGP + thread](https://mdws.forumchitchat.com/post/358-mgp-coming-soon-8394032)) measured about `40.3 gr H2O` fireformed. That figure describes the later variant, not the standard 1.630" .358 MGP.
+
+**Sources**
+- MGP Customs, archived "358 MGP" page (standard 6.8 SPC bolt, modified PRI magazines): [Wayback Machine, Dec 2015](https://web.archive.org/web/20151222133238/http://mgpcustoms.com/358_MGP.html)
+- MGP Customs, archived "Forming Brass" page (trim to `1.630"`, with case photos): [Wayback Machine, Dec 2015](https://web.archive.org/web/20151224084025/http://mgpcustoms.com/Forming_Brass.html)
+- MGP Customs, archived "Load Data" page (fireformed cases trimmed to `1.630"`, `2.260"` COAL with the 200 gr FTX): [Wayback Machine, Dec 2015](https://web.archive.org/web/20151225145609/http://mgpcustoms.com/Load_Data.html)
+- Modern Sporting Rifle Evolution, "[358 MGP Intro](https://mdws.forumchitchat.com/post/358-mgp-intro-7742913)" (designer's measured velocities)
+- Modern Sporting Rifle Evolution, "[358 MGP + Coming Soon](https://mdws.forumchitchat.com/post/358-mgp-coming-soon-8394032)" (neck shortened `.070"` to `1.630"`; `.22 Nosler`-based variant capacity)
+- CarolinaFirearmsForum, "[358 MGP](https://carolinafirearmsforum.com/index.php?threads/358-mgp.45072/)" (independent pressure testing; short-neck comment)
+
+---
+
 ## Included Files
 
 - [`358-MAC-Concept-Record-2026-12-27.pdf`](358-MAC-Concept-Record-2026-12-27.pdf) — Full 3-page dated specification, design notes, ballistics, and 2D drawing
 - [`358-MAC-Market-Comparison-2026-12-27.pdf`](358-MAC-Market-Comparison-2026-12-27.pdf) — 2-page visual comparison tables and 4-panel charts vs. market cartridges
 - [`358-mac-drawing.pdf`](358-mac-drawing.pdf) / [`358-mac-drawing.png`](358-mac-drawing.png) — Standalone SAAMI-style 2D concept drawing
+- [`358-mac-vs-358-mgp.png`](358-mac-vs-358-mgp.png) — Same-scale comparison drawing of the .358 MAC and the .358 MGP
 - [`SHA256SUMS.txt`](SHA256SUMS.txt) — Cryptographic file fingerprints
 - [`LICENSE`](LICENSE) — Creative Commons Attribution 4.0 International (`CC BY 4.0`)
 
